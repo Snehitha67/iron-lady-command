@@ -1,0 +1,8 @@
+{
+  "short_name": "Iron Lady",
+  "name": "Iron Lady Command Center",
+  "start_url": ".",
+  "display": "standalone",
+  "theme_color": "#e8a838",
+  "background_color": "#ffffff"
+}
